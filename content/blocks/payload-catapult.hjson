@@ -1,0 +1,27 @@
+type: PayloadBlock
+name: "Грузовая катапульта"
+description: "Запускает грузы (блоки и юнитов) по прямой в любой доступный для строительства тайл. Сносит только постройки, но не природные скалы. Учитывает размер груза."
+size: 4
+payloadSpeed: 0.7
+payloadRotateSpeed: 5
+outputsPayload: false
+acceptsPayload: true
+hasPower: true
+configurable: true
+consumes: {
+  power: 6.6666667
+}
+requirements: [
+  beryllium/180
+  silicon/120
+  graphite/100
+]
+category: distribution
+research: {
+  parent: duct
+  requirements: [
+    beryllium/400
+    silicon/300
+    graphite/250
+  ]
+}

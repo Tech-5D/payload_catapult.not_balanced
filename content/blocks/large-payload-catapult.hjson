@@ -1,0 +1,28 @@
+type: PayloadBlock
+name: "Большая грузовая катапульта"
+description: "Увеличенная грузовая катапульта 6x6 с дальностью 150 тайлов. Сносит только постройки, но не природные скалы и не зону ядер."
+size: 6
+payloadSpeed: 0.7
+payloadRotateSpeed: 5
+outputsPayload: false
+acceptsPayload: true
+hasPower: true
+configurable: true
+consumes: {
+  power: 12.5
+}
+requirements: [
+  beryllium/350
+  tungsten/220
+  silicon/250
+  oxide/80
+]
+category: distribution
+research: {
+  parent: payload-catapult
+  requirements: [
+    beryllium/900
+    tungsten/600
+    silicon/600
+  ]
+}
