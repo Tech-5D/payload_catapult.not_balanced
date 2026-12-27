@@ -1,8 +1,8 @@
 {
   "name": "payload-catapults",
-  "displayName": "Payload Catapults + Erekir Core Mining",
-  "author": "Modder",
-  "description": "Adds 4x4 and 6x6 Payload Catapults with Erekir Payload Launcher sprites and teaches Erekir core units to mine copper and Serpulo ores.",
-  "version": "3.0",
+  "displayName": "Payload Catapults(disbalance)",
+  "author": "Tech-D",
+  "description": "Adds 4x4 and 6x6 Payload Catapults, it can shoot on any tile(not valls and cores), and I think its VERY disbalanced",
+  "version": "1.0",
   "minGameVersion": "146"
 }
